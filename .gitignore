@@ -1,0 +1,11 @@
+# Ignorar el entorno virtual de Python
+venv/
+
+# Ignorar archivos temporales o de caché
+__pycache__/
+.pytest_cache/
+.vscode/ # Opcional: ignorar configuraciones del editor
+*.pyc
+
+# Ignorar archivos específicos del sistema
+.DS_Store # macOS files
